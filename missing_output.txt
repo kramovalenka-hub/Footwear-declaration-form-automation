@@ -1,0 +1,32 @@
+﻿Searching Inbox > AA My team > Central OPS for FedEx footwear requests...
+
+FedEx footwear requests: 11 tracking numbers.
+  in Sent  385276122760
+  in Sent  385260637219
+  in Sent  385243957547
+  in Sent  385253836065
+  SEND     385189804252
+  in Sent  385257684413
+  in Sent  385245476688
+  in Sent  385195534220
+  SEND     385148951147
+  SEND     385140942954
+  SEND     385130867277
+
+4 PDF(s) in the folder:
+  SEND  Footwear_Declarations_385189804252.pdf   subject: 385189804252
+  SEND  Footwear_Declarations_385148951147.pdf   subject: 385148951147
+  SEND  Footwear_Declarations_385140942954.pdf   subject: 385140942954
+  SEND  Footwear_Declarations_385130867277.pdf   subject: 385130867277
+
+Emailing Footwear_Declarations_385189804252.pdf ...
+  Done: Footwear_Declarations_385189804252.pdf sent and moved to Sent.
+Emailing Footwear_Declarations_385148951147.pdf ...
+  Done: Footwear_Declarations_385148951147.pdf sent and moved to Sent.
+Emailing Footwear_Declarations_385140942954.pdf ...
+  Done: Footwear_Declarations_385140942954.pdf sent and moved to Sent.
+Emailing Footwear_Declarations_385130867277.pdf ...
+  Done: Footwear_Declarations_385130867277.pdf sent and moved to Sent.
+
+Emails sent: 4. Problems to look at: 0.
+Missing.xlsx: 0 row(s) added, 3 removed because they now have a PDF.
